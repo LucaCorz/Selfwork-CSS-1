@@ -1,0 +1,27 @@
+/* Un colore personalizzato per i titoli */
+/* Due font personalizzati, uno per il titolo e uno per il testo */
+/* Inserire almeno un background-image da qualche parte */
+body{
+    font-family: "Elms Sans", sans-serif;
+    background-image: url("./immagini/Sfondo\ sito\ Aulab.webp");
+}
+
+h1, h3{
+    color: yellow;
+    font-family: "Merienda", sans-serif;
+}
+
+h5, p, ul{
+    color: white;
+}
+
+/* Inserire almeno un background-color da qualche parte */
+.logo{
+    background: #efff0f;
+    background: linear-gradient(229deg, rgba(239, 255, 15, 0.5) 0%, rgba(250, 250, 250, 0.5) 46%, rgba(255, 204, 0, 0.5) 56%, rgba(237, 221, 83, 0.5) 100%);
+}
+
+/* Fare in modo che all’hover su un elemento il colore di sfondo cambi */
+article > p:hover{
+    background-color: #0e032b;
+}
